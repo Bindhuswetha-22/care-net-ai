@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+numpy
+joblib
+langchain
+chromadb
+openai
+sentence-transformers
+pydantic
+requests
